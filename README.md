@@ -1,0 +1,2 @@
+# RubyLLM Experiments
+Have fun!
